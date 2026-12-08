@@ -1,0 +1,37 @@
+{
+  "dataset": "Kermany et al. 2018, Mendeley Data v3 (rscbjbr9sj), chest_xray",
+  "semilla": 42,
+  "fraccion_pacientes_val": 0.1,
+  "limpieza": {
+    "total_original": 5856,
+    "corruptas": 0,
+    "train_iguales_a_test": 0,
+    "duplicados_en_train": 26,
+    "total_limpio": 5830
+  },
+  "conteos": {
+    "train": {
+      "NORMAL": 1214,
+      "PNEUMONIA": 3469
+    },
+    "val": {
+      "NORMAL": 134,
+      "PNEUMONIA": 389
+    },
+    "test": {
+      "NORMAL": 234,
+      "PNEUMONIA": 390
+    }
+  },
+  "pacientes": {
+    "train": 3112,
+    "val": 346,
+    "test": 432
+  },
+  "ratio_desbalance_train": 2.857,
+  "pesos_clase": {
+    "0_NORMAL": 1.9287,
+    "1_PNEUMONIA": 0.675
+  },
+  "accuracy_linea_base_siempre_neumonia_test": 0.625
+}

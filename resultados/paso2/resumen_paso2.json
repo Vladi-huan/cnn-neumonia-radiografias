@@ -1,0 +1,54 @@
+{
+  "img": 224,
+  "batch": 32,
+  "semilla": 42,
+  "pesos_clase": {
+    "0": 1.9287,
+    "1": 0.675
+  },
+  "aumento_datos": "RandomRotation 0.03, RandomZoom 0.10, RandomTranslation 0.05, RandomContrast 0.10 (sin volteo)",
+  "modelos": {
+    "cero": {
+      "archivo": "modelos/cnn_desde_cero.keras",
+      "parametros": 1208161,
+      "epocas": 30,
+      "tiempo_min": 16.1,
+      "validacion_umbral_0_5": {
+        "umbral": 0.5,
+        "accuracy": 0.9751,
+        "sensibilidad": 0.9717,
+        "especificidad": 0.9851,
+        "precision": 0.9947,
+        "f1": 0.9831,
+        "auc": 0.9971,
+        "VP": 378.0,
+        "FN": 11.0,
+        "VN": 132.0,
+        "FP": 2.0
+      },
+      "umbral_sens95_val": 0.5904
+    },
+    "tl": {
+      "archivo": "modelos/densenet121_tl.keras",
+      "parametros": 7038529,
+      "epocas": 20,
+      "tiempo_min": 8.5,
+      "validacion_umbral_0_5": {
+        "umbral": 0.5,
+        "accuracy": 0.9675,
+        "sensibilidad": 0.9589,
+        "especificidad": 0.9925,
+        "precision": 0.9973,
+        "f1": 0.9777,
+        "auc": 0.9967,
+        "VP": 373.0,
+        "FN": 16.0,
+        "VN": 133.0,
+        "FP": 1.0
+      },
+      "umbral_sens95_val": 0.2924
+    }
+  },
+  "mejor_por_auc_val": "CNN desde cero",
+  "nota": "El conjunto de prueba no se usó en este paso; se evalúa en el paso 3."
+}

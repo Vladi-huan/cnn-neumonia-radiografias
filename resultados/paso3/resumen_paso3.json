@@ -1,0 +1,261 @@
+{
+  "img": 224,
+  "modelo_final": {
+    "clave": "cero",
+    "nombre": "CNN desde cero",
+    "archivo": "modelos/cnn_desde_cero.keras",
+    "umbral": 0.5904,
+    "criterio": "mejor AUC en validación; umbral con sensibilidad ≥ 95 % en validación"
+  },
+  "prueba": {
+    "cero|0.5": {
+      "metricas": {
+        "sensibilidad": 0.9923,
+        "especificidad": 0.8632,
+        "precision": 0.9236,
+        "f1": 0.9567,
+        "accuracy": 0.9439,
+        "auc": 0.9892,
+        "VP": 387.0,
+        "FN": 3.0,
+        "VN": 202.0,
+        "FP": 32.0
+      },
+      "ic95": {
+        "sensibilidad": [
+          0.9821,
+          1.0
+        ],
+        "especificidad": [
+          0.8194,
+          0.9079
+        ],
+        "precision": [
+          0.8995,
+          0.949
+        ],
+        "f1": [
+          0.9423,
+          0.9708
+        ],
+        "accuracy": [
+          0.9263,
+          0.9615
+        ],
+        "auc": [
+          0.9812,
+          0.9953
+        ]
+      }
+    },
+    "cero|clínico (val)": {
+      "metricas": {
+        "sensibilidad": 0.9923,
+        "especificidad": 0.8675,
+        "precision": 0.9258,
+        "f1": 0.9579,
+        "accuracy": 0.9455,
+        "auc": 0.9892,
+        "VP": 387.0,
+        "FN": 3.0,
+        "VN": 203.0,
+        "FP": 31.0
+      },
+      "ic95": {
+        "sensibilidad": [
+          0.9821,
+          1.0
+        ],
+        "especificidad": [
+          0.8227,
+          0.9095
+        ],
+        "precision": [
+          0.9007,
+          0.9501
+        ],
+        "f1": [
+          0.9435,
+          0.9714
+        ],
+        "accuracy": [
+          0.9279,
+          0.9615
+        ],
+        "auc": [
+          0.9812,
+          0.9952
+        ]
+      }
+    },
+    "tl|0.5": {
+      "metricas": {
+        "sensibilidad": 0.9821,
+        "especificidad": 0.8632,
+        "precision": 0.9229,
+        "f1": 0.9516,
+        "accuracy": 0.9375,
+        "auc": 0.9888,
+        "VP": 383.0,
+        "FN": 7.0,
+        "VN": 202.0,
+        "FP": 32.0
+      },
+      "ic95": {
+        "sensibilidad": [
+          0.9684,
+          0.9928
+        ],
+        "especificidad": [
+          0.8174,
+          0.9054
+        ],
+        "precision": [
+          0.896,
+          0.9469
+        ],
+        "f1": [
+          0.9358,
+          0.9665
+        ],
+        "accuracy": [
+          0.9183,
+          0.9567
+        ],
+        "auc": [
+          0.9816,
+          0.9945
+        ]
+      }
+    },
+    "tl|clínico (val)": {
+      "metricas": {
+        "sensibilidad": 0.9846,
+        "especificidad": 0.8333,
+        "precision": 0.9078,
+        "f1": 0.9446,
+        "accuracy": 0.9279,
+        "auc": 0.9888,
+        "VP": 384.0,
+        "FN": 6.0,
+        "VN": 195.0,
+        "FP": 39.0
+      },
+      "ic95": {
+        "sensibilidad": [
+          0.9711,
+          0.995
+        ],
+        "especificidad": [
+          0.7826,
+          0.8814
+        ],
+        "precision": [
+          0.8793,
+          0.9347
+        ],
+        "f1": [
+          0.9285,
+          0.9604
+        ],
+        "accuracy": [
+          0.9071,
+          0.9487
+        ],
+        "auc": [
+          0.982,
+          0.9944
+        ]
+      }
+    }
+  },
+  "auc_solo_resolucion": 0.9584,
+  "spearman_resolucion_prob": {
+    "cero_NORMAL": [
+      -0.318,
+      6.632819842811371e-07
+    ],
+    "cero_NEUMONÍA": [
+      -0.585,
+      3.1600056785736902e-37
+    ],
+    "tl_NORMAL": [
+      -0.225,
+      0.0005251967036106015
+    ],
+    "tl_NEUMONÍA": [
+      -0.602,
+      7.402060110495205e-40
+    ]
+  },
+  "brier": {
+    "cero": 0.0473,
+    "tl": 0.0426
+  },
+  "gradcam_fraccion_borde": {
+    "cero": [
+      0.365,
+      0.113
+    ],
+    "tl": [
+      0.492,
+      0.17
+    ]
+  },
+  "subtipos": [
+    {
+      "Modelo": "CNN desde cero",
+      "Subtipo": "bacteriana",
+      "n": 242,
+      "Sensibilidad (umbral clínico)": 0.992,
+      "No detectadas": 2.0,
+      "Especificidad (umbral clínico)": NaN,
+      "Falsas alarmas": NaN
+    },
+    {
+      "Modelo": "CNN desde cero",
+      "Subtipo": "viral",
+      "n": 148,
+      "Sensibilidad (umbral clínico)": 0.993,
+      "No detectadas": 1.0,
+      "Especificidad (umbral clínico)": NaN,
+      "Falsas alarmas": NaN
+    },
+    {
+      "Modelo": "CNN desde cero",
+      "Subtipo": "normal",
+      "n": 234,
+      "Sensibilidad (umbral clínico)": NaN,
+      "No detectadas": NaN,
+      "Especificidad (umbral clínico)": 0.868,
+      "Falsas alarmas": 31.0
+    },
+    {
+      "Modelo": "DenseNet121 (transfer learning)",
+      "Subtipo": "bacteriana",
+      "n": 242,
+      "Sensibilidad (umbral clínico)": 0.979,
+      "No detectadas": 5.0,
+      "Especificidad (umbral clínico)": NaN,
+      "Falsas alarmas": NaN
+    },
+    {
+      "Modelo": "DenseNet121 (transfer learning)",
+      "Subtipo": "viral",
+      "n": 148,
+      "Sensibilidad (umbral clínico)": 0.993,
+      "No detectadas": 1.0,
+      "Especificidad (umbral clínico)": NaN,
+      "Falsas alarmas": NaN
+    },
+    {
+      "Modelo": "DenseNet121 (transfer learning)",
+      "Subtipo": "normal",
+      "n": 234,
+      "Sensibilidad (umbral clínico)": NaN,
+      "No detectadas": NaN,
+      "Especificidad (umbral clínico)": 0.833,
+      "Falsas alarmas": 39.0
+    }
+  ]
+}
