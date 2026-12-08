@@ -27,7 +27,8 @@ El umbral de cada modelo se fijó en **validación** para que la sensibilidad fu
 ├── predecir.py            # Inferencia por consola sobre radiografías nuevas
 ├── app_gradio.py          # Demo web (Gradio): probabilidad, decisión y mapa Grad-CAM
 ├── modelos/
-│   └── cnn_desde_cero.keras   # Pesos del modelo final (ver modelos/README.md)
+│   ├── cnn_desde_cero.keras   # Pesos del modelo final (24 MB)
+│   └── densenet121_tl.keras   # Pesos del modelo de comparación (64 MB)
 ├── resultados/
 │   ├── paso1/   # Figuras del análisis exploratorio y resumen_paso1.json (pesos de clase, conteos)
 │   ├── paso2/   # Curvas de aprendizaje, comparación en validación, resumen_paso2.json
@@ -43,7 +44,7 @@ El umbral de cada modelo se fijó en **validación** para que la sensibilidad fu
 | Preparación de datos sin fuga (descargar, limpiar, transformar y dividir) | `notebooks/paso1_preparacion_datos.ipynb` |
 | Entrenamiento (arquitectura, compilación, GPU, guardado de pesos) | `notebooks/paso2_entrenamiento_modelos.ipynb` |
 | Evaluación e inferencia con el modelo ya entrenado | `notebooks/paso3_evaluacion_gradcam.ipynb` y `predecir.py` |
-| Pesos del modelo entrenado | `modelos/cnn_desde_cero.keras` |
+| Pesos del modelo entrenado | `modelos/cnn_desde_cero.keras` y `modelos/densenet121_tl.keras` |
 | Demo o interfaz básica | `app_gradio.py` |
 | Presentación de defensa | `docs/Defensa_CNN_Neumonia_UPEA.pptx` |
 
